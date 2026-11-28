@@ -5,20 +5,15 @@
       "cookie_fingerprint": "1d99feb4e0de2b0a",
       "cookie_first_seen": "2026-08-02",
       "fail_streak": 0,
-      "last_point_gain": "2026-11-28",
-      "last_run": "2026-11-28",
-      "last_success": "2026-11-28",
-      "total_runs": 117,
+      "last_point_gain": "2026-11-29",
+      "last_run": "2026-11-29",
+      "last_success": "2026-11-29",
+      "total_runs": 118,
       "zero_point_streak": 0
     }
   },
-  "last_run_at": "2026-11-28T08:01:18.755959+08:00",
+  "last_run_at": "2026-11-29T06:29:04.362168+08:00",
   "runs": [
-    {
-      "accounts": 1,
-      "date": "2026-10-30",
-      "total_points": 14
-    },
     {
       "accounts": 1,
       "date": "2026-10-31",
@@ -162,6 +157,11 @@
     {
       "accounts": 1,
       "date": "2026-11-28",
+      "total_points": 14
+    },
+    {
+      "accounts": 1,
+      "date": "2026-11-29",
       "total_points": 14
     }
   ],
